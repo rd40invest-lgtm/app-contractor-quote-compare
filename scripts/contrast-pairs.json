@@ -1,0 +1,31 @@
+{
+  "text": [
+    ["--ffg-charcoal", "--ffg-concrete"],
+    ["--ffg-charcoal", "--ffg-white"],
+    ["--ffg-charcoal", "--ffg-soft"],
+    ["--ffg-steel", "--ffg-concrete"],
+    ["--ffg-steel", "--ffg-white"],
+    ["--ffg-green", "--ffg-concrete"],
+    ["--ffg-green", "--ffg-white"],
+    ["--ffg-white", "--ffg-green"],
+    ["--ffg-white", "--ffg-green-dark"],
+    ["--ffg-white", "--ffg-charcoal"],
+    ["--ffg-green-dark", "--ffg-concrete"],
+    ["--flag-high", "--ffg-white"],
+    ["--flag-high", "--ffg-concrete"],
+    ["--flag-medium", "--ffg-white"],
+    ["--flag-medium", "--ffg-concrete"],
+    ["--flag-note", "--ffg-white"],
+    ["--flag-note", "--ffg-concrete"],
+    ["--flag-ok", "--ffg-white"]
+  ],
+  "graphic": [
+    ["--ffg-focus", "--ffg-concrete"],
+    ["--ffg-focus", "--ffg-white"],
+    ["--ffg-focus", "--ffg-soft"],
+    ["--ffg-focus", "--ffg-charcoal"],
+    ["--ffg-green", "--ffg-white"],
+    ["--ffg-olive", "--ffg-concrete"],
+    ["--flag-high", "--ffg-white"]
+  ]
+}

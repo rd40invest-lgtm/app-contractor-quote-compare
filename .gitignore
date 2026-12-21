@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-sitekey/
+.dev.vars
+.wrangler/
+playwright-report/
+test-results/
+blob-report/
+*.local
+.DS_Store
+docs/screens/**/*.pdf

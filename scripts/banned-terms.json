@@ -1,0 +1,49 @@
+{
+  "fragments": [
+    ["S", "LA"],
+    ["G", "L"],
+    ["l", "ive"],
+    ["l", "ively"],
+    ["l", "ives"],
+    ["real", " time"],
+    ["real", "-", "time"],
+    ["real", "time"],
+    ["Gr", "ant"],
+    ["Gr", "ants"],
+    ["Gr", "anted"],
+    ["Gr", "anting"],
+    ["F", "CA"],
+    ["Facility Condition", " Assessment"],
+    ["turn", "key"],
+    ["audit", "-", "ready"],
+    ["audit", " ready"],
+    ["24", "/", "7"],
+    ["response", " turn", "arounds"],
+    ["off", "line"],
+    ["compli", "ant"],
+    ["compli", "ance"],
+    ["Ap", "ex"],
+    ["Site", " Ready"],
+    ["Site", "Ready"],
+    ["Facility", " Ready Check"],
+    ["Facility", "Ready Check"],
+    ["Site", " Walk"],
+    ["Site", "Walk"]
+  ],
+  "phrases": [
+    ["new", " company"],
+    ["just", " launched"],
+    ["no", " clients yet"],
+    ["first", " customers"]
+  ],
+  "soft": [
+    ["p", "ass"],
+    ["f", "ail"],
+    ["cert", "ified"],
+    ["guaran", "tee"],
+    ["sc", "am"],
+    ["rip", "-", "off"],
+    ["will ", "p", "ass inspection"]
+  ],
+  "allowExact": ["Contractor Quote & Scope Audit"]
+}
